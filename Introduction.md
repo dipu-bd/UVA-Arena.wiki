@@ -1,5 +1,3 @@
-# UVA-Arena
-
 ![UVA Arena Icon](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/UVA%20Arena.png) 
  
 **UVA Arena** (c) 2014, is a free, windows based, open source software to help you with your programming practice. It is based on popular [UVA Online Judge](http://uva.onlinejudge.org/) and uses APIs from [uHunt](http://uhunt.felix-halim.net/). 
@@ -13,8 +11,7 @@ The most attractive feature of **UVA Arena** might be its user profile section. 
 Overall, this is a software to use for heavy users and serious programmers. At a first glance, it might seem too much for any beginners, but once you get used to it you will find it very useful and easy. This is a good tool for lazy programmers who don't want to repeat same actions over and over again and wants to eat the ready-made food. 
 
 # Developer 
-
-> Sudipto Chandra Dipu  
+> __Sudipto Chandra Dipu__  
 > [dipu.sudipta@gmail.com](dipu.sudipta@gmail.com) 
 
 # External Controls and Elements 
