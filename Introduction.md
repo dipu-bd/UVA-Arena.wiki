@@ -2,11 +2,11 @@
  
 **UVA Arena** (c) 2014, is a free, windows based, open source software to help you with your programming practice. It is based on popular [UVA Online Judge](http://uva.onlinejudge.org/) and uses APIs from [uHunt](http://uhunt.felix-halim.net/). 
 
-Main target of this software is to provide a useful and informative tool to the users to help then with their programming practice. Today programming has become a very competitive field. You need to keep track of your progress daily, learn new things, and of-course solve new problems as fast as you can. Problem picking and managing your codes neatly is a time wasting process. You can minimize this wasting of time as much as possible using **UVA Arena**. 
+Main target of this software is to provide a useful and informative tool to the users to help them with their programming practice. Today programming has become a very competitive field. You need to keep track of your progress daily, learn new things, and of-course solve new problems as fast as you can. Problem picking and managing your codes is a time consuming process. You can minimize this wasting of time as much as possible using **UVA Arena**. 
 
-Almost every features of [uHunt](http://uhunt.felix-halim.net/) has been included in this software. It also has many other useful features.
+Almost every features of [uHunt](http://uhunt.felix-halim.net/) has been included in this software. It also has many other useful features. ([List of features](List-of-Features))
 
-This is a software for heavy users and serious programmers. It might seem too much to take at a first glance for any beginners. But once you get used to it, I think you will find it very useful and easy.
+This is a software for heavy users and serious programmers. It might seem too much to take at first glance. But once you get used to it, I think you will find it very useful and easy.
 
 # Dependent Projects
 This software uses controls from the following sources-
