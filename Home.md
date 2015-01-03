@@ -3,7 +3,7 @@ Welcome to the UVA-Arena wiki! This will help you to understand how this softwar
 # Contents
 
 * [Introduction](Introduction)
-* [Basic Features](Basic-Features)
+* [Basic Features](List-of-Features)
 * Quick Guide
 * Installation Manual
 * Frequently Asked Questions
