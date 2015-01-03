@@ -8,8 +8,8 @@ Almost every features of [uHunt](http://uhunt.felix-halim.net/) has been include
 
 This is a software for heavy users and serious programmers. It might seem too much to take at a first glance for any beginners. But once you get used to it, I think you will find it very useful and easy.
 
-# Third Parth Controls
-This software uses third party controls from the following sources-
+# Dependent Projects
+This software uses controls from the following sources-
 * [uHunt API](http://uhunt.felix-halim.net/api) for user's information and problem database and latest judge status. 
 * [ActiveButtons.NET](https://github.com/TheCodeKing/ActiveButtons.Net), for title bar buttons.
 * [Fast Colored Text Box](http://www.codeproject.com/Articles/161871/Fast-Colored-TextBox-for-syntax-highlighting) for Syntax Highlighting and Code Editing 
