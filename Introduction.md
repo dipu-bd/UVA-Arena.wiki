@@ -6,9 +6,9 @@ Main target of this software is to provide a useful and informative tool to the 
 
 Almost every features of [uHunt](http://uhunt.felix-halim.net/) has been included in this software. It also has many other useful features. ([List of features](List-of-Features))
 
-This is a software for heavy users and serious programmers. It might seem too much to take at first glance. But once you get used to it, I think you will find it very useful and easy.
+This is a software for heavy users and serious programmers. It might seem too much to take at first glance. But once you get used to it, I think you will find it very easy and helpful.
 
-# Dependent Projects
+### Dependent Projects
 This software uses controls from the following sources-
 * [uHunt API](http://uhunt.felix-halim.net/api) for user's information and problem database and latest judge status. 
 * [ActiveButtons.NET](https://github.com/TheCodeKing/ActiveButtons.Net), for title bar buttons.
@@ -19,6 +19,6 @@ This software uses controls from the following sources-
 * To plot graphs in user progress tracker [ZedGraph](http://sourceforge.net/projects/zedgraph/) was used.
 * To Compress and Decompress Problems data pack [Don Net Zip](https://github.com/eropple/dotnetzip) was used.
 
-# Developer 
+## Developer 
 > __Sudipto Chandra Dipu__  
 > <dipu.sudipta@gmail.com> 
