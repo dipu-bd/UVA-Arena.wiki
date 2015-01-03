@@ -2,8 +2,8 @@ Welcome to the UVA-Arena wiki! This will help you to understand how this softwar
 
 # Contents
 
-* [Introduction](https://github.com/dipu-bd/UVA-Arena/wiki/Introduction)
-* [Basic Features](https://github.com/dipu-bd/UVA-Arena/wiki/Basic-Features)
+* [Introduction](Introduction)
+* [Basic Features](Basic-Features)
 * Quick Guide
 * Installation Manual
 * Frequently Asked Questions
