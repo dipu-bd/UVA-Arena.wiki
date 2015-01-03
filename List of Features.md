@@ -1,6 +1,6 @@
 Here is a brief list of the features that this software provides:   
 
-### Problem Viewer 
+##### Problem Viewer 
 * View list of all problems of UVA Online Judge
 * Download and store problem descriptions. (Both html and pdf versions are available) 
 * View last submissions made on a problem.
@@ -16,7 +16,7 @@ Here is a brief list of the features that this software provides:
 * Restore previously downloaded problem descriptions
 * Search problem list as well as problem description using Deep Search option. 
 
-### Code Editor
+##### Code Editor
 * Edit and compile code.
 * Available compilers are C, C++, and Java. 
 * Auto management of problem's codes.
@@ -28,12 +28,12 @@ Here is a brief list of the features that this software provides:
 * Browse uDebug from a tab page.
 * Submit problem: You don't have to copy-paste codes. Everything is automated. 
 
-### Judge Status
+##### Judge Status
 * View latest submissions at [UVA Online Judge](http://uva.onlinejudge.org/) here.
 * Add selected user to your favourite list.
 * Control auto update option as you like. 
 
-### User Statistics
+##### User Statistics
 * Download all of your submissions offline.
 * Sort and group your user's submissions according to your wish.
 * Graph to represent submissions and accepted over time, verdict of submissions, language used, and rank cloud for different ranks on accepted problems.
