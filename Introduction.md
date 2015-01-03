@@ -9,15 +9,16 @@ Almost every features of [uHunt](http://uhunt.felix-halim.net/) has been include
 This is a software for heavy users and serious programmers. It might seem too much to take at first glance. But once you get used to it, I think you will find it very easy and helpful.
 
 ### Dependent Projects
-This software uses controls from the following sources-
+This software uses controls from the following sources- 
 * [uHunt API](http://uhunt.felix-halim.net/api) for user's information and problem database and latest judge status. 
 * [ActiveButtons.NET](https://github.com/TheCodeKing/ActiveButtons.Net), for title bar buttons.
-* [Fast Colored Text Box](http://www.codeproject.com/Articles/161871/Fast-Colored-TextBox-for-syntax-highlighting) for Syntax Highlighting and Code Editing 
-* For parsing and editing HTML files, [HTML Agility Pack](http://htmlagilitypack.codeplex.com/).
-* [NewtonSoft.JSON](http://james.newtonking.com/json) to parse [JSON](http://en.wikipedia.org/wiki/JSON) data file.
-* [Object List View](http://objectlistview.sourceforge.net/cs/index.html) is the _most used and notable control_.
-* To plot graphs in user progress tracker [ZedGraph](http://sourceforge.net/projects/zedgraph/) was used.
-* To Compress and Decompress Problems data pack [Don Net Zip](https://github.com/eropple/dotnetzip) was used.
+* For parsing and editing HTML files, [HTML Agility Pack](http://htmlagilitypack.codeplex.com/). 
+* [NewtonSoft.JSON](http://james.newtonking.com/json) to parse [JSON](http://en.wikipedia.org/wiki/JSON) data file. 
+* [Object List View](http://objectlistview.sourceforge.net/cs/index.html) is the _most used and notable control_. 
+* Second most used is [Fast Colored Text Box](https://github.com/PavelTorgashov/FastColoredTextBox) for Syntax Highlighting and Code Editing.  
+* To plot graphs in user progress tracker [ZedGraph](http://sourceforge.net/projects/zedgraph/) was used. 
+* To Compress and Decompress Problems data pack [Don Net Zip](https://github.com/eropple/dotnetzip) was used. 
+* Icon resources are mostly open-source. But I couldn't look up the licences for all icons. Please inform me if any icon here is under copyright protection.
 
 ## Developer 
 > __Sudipto Chandra Dipu__  
