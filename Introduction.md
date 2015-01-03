@@ -12,7 +12,7 @@ Overall, this is a software to use for heavy users and serious programmers. At a
 
 # Developer 
 > __Sudipto Chandra Dipu__  
-> [dipu.sudipta@gmail.com](dipu.sudipta@gmail.com) 
+> <dipu.sudipta@gmail.com> 
 
 # External Controls and Elements 
 * [uHunt API](http://uhunt.felix-halim.net/api) for user's information and problem database and latest judge status. 
