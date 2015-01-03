@@ -1,5 +1,4 @@
 Here is a brief list of some basic features of this product:  
-
 * View all of the problems from UVA Online Judge along with their descriptions.
 * Sort and group problem list according to volumes, names, levels and DACU.
 * Added basic categories from uHunt. But you can categorize problems as your wish. 
