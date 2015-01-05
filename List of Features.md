@@ -40,4 +40,6 @@ Here is a brief list of the features that this software provides:
 * World Rank-list: Your position in the world, or users staring from a specific position.
 * Compare submissions between two users.  
 
-![Problems](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/problems.png) ![Codes](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/codes.PNG) ![Judge Status](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/judge_status.png) ![User Status](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/user_status.compare.PNG)
+![Problems](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/problems.png) 
+![Codes](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/codes.PNG) 
+![Judge Status](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/wiki/judge_status.png)
