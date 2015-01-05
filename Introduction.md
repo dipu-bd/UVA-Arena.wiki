@@ -1,4 +1,4 @@
-[![UVA Arena Icon](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/UVA%20Arena.png)](https://github.com/dipu-bd/UVA-Arena)
+[![UVA Arena Icon](https://github.com/dipu-bd/UVA-Arena/blob/master/Images/Main.png)](https://github.com/dipu-bd/UVA-Arena)
  
 **UVA Arena** (c) 2014, is a free, windows based, open source software to help you with your programming practice. It is based on popular [UVA Online Judge](http://uva.onlinejudge.org/) and uses APIs from [uHunt](http://uhunt.felix-halim.net/). 
 
@@ -18,7 +18,8 @@ This software uses controls from the following sources-
 * Second most used is [Fast Colored Text Box](https://github.com/PavelTorgashov/FastColoredTextBox) for Syntax Highlighting and Code Editing.  
 * To plot graphs in user progress tracker [ZedGraph](http://sourceforge.net/projects/zedgraph/) was used. 
 * To Compress and Decompress Problems data pack [Don Net Zip](https://github.com/eropple/dotnetzip) was used. 
-* Icon resources are mostly open-source. But I couldn't look up the licences for all icons. Please inform me if any icon here is under copyright protection.
+* Main icon is a licenced as "Free for non-commercial use". Downloaded from [here](http://www.iconarchive.com/show/stark-icons-by-fruityth1ng/Applications-icon.html)  
+* Icon resources are mostly open-source and many of them are downloaded from [IconArchive](http://www.iconarchive.com/). I couldn't look up the licences for all icons. Please inform me if any icon here is under strict copyright protection.
 
 ## Developer 
 > __Sudipto Chandra Dipu__  
