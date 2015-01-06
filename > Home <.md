@@ -4,7 +4,8 @@ Welcome to the UVA-Arena wiki! This will help you to understand how this softwar
 
 * [Introduction](Introduction)
 * [Basic Features](List-of-Features)
-* Quick Guide
-* Installation Manual
-* Frequently Asked Questions
-* End of user licence
+* [A little History](A-little-History)
+* [Quick Guide](Quick-Guide)
+* [Installation Manual](Installation-Manual)
+* [Frequently Asked Questions](FAQ)
+* [End of user licence](http://www.gnu.org/licenses/) 
