@@ -8,6 +8,6 @@ Welcome to the UVA-Arena wiki! This guide will help you to understand different 
 * [Quick Guide](Quick-Guide)
 * [Installation Manual](Installation-Manual)
 * [Frequently Asked Questions](FAQ)
-* [End of user licence](End-of-user-licence)
+* [End of user licence](Introduction#licence-information)
 * [Support Page](https://sourceforge.net/projects/uvaarena/support)
 
