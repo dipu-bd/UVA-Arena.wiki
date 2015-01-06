@@ -8,10 +8,10 @@ But it was not complete. As there are bugs in every good litchi, the more new fe
 
 It took me a long time to make **UVA Arena**. The reason is not only because it was big project for a single person, but also I couldn't give my time continuously as I was busy. But every time I came back to develop this software is because it was really fun. I was able to learn many new things about software developing from this project. 
 
-Mankind seems to share fun thing, and I am no different. As I had fun with this software I like to share it to all. I don't know if it will be that useful, because there are many other good site for problem solving than just UVA. But I think this software will be a great help for the beginners. And also it may provide a big support for the old UVA fans. 
+Mankind seems to share fun things, and I am no different. As I had fun with this software I like to share it with all. I don't know how much useful it will be, because there are many good sites for problem solving other than UVA. But I think this software will be a great help for the beginners and a big support for the old UVA fans. 
 
 Though, this software is actually the third version, as I changed the name, I restarted the version count from 1.0. Of-course there will be some nasty looking creatures called **BUG** hidden somewhere inside the thousands of lines of codes. But I will kill them all one by one if I manage to find them. 
 
 Don't wait to [Report any bug](https://github.com/dipu-bd/UVA-Arena/issues) if they bite you.
 
-Also feel free to [suggest any new feature](https://github.com/dipu-bd/UVA-Arena/issues). If I have free time, I will gladly work with them. 
+Also feel free to [suggest any new feature](https://github.com/dipu-bd/UVA-Arena/issues). If I have free time, I will gladly work them out.  
