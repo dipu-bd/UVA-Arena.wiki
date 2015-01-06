@@ -1,6 +1,6 @@
-Welcome to the UVA-Arena wiki! This will help you to understand how this software works. Feel free to check here anythime you face some problems.
+Welcome to the UVA-Arena wiki! This guide will help you to understand different features of UVA Arena and their usage. Also FAQ section has lots of basic questions answered. If you have any question, first look into [FAQ section](FAQ) or try to read the related articles from the following contents. If you still don't have the answer, ask your question [here](https://sourceforge.net/projects/uvaarena/support).
 
-# Contents
+### Contents
 
 * [Introduction](Introduction)
 * [Basic Features](List-of-Features)
@@ -8,4 +8,6 @@ Welcome to the UVA-Arena wiki! This will help you to understand how this softwar
 * [Quick Guide](Quick-Guide)
 * [Installation Manual](Installation-Manual)
 * [Frequently Asked Questions](FAQ)
-* [End of user licence](http://www.gnu.org/licenses/) 
+* [End of user licence](End-of-user-licence)
+* [Support Page](https://sourceforge.net/projects/uvaarena/support)
+
