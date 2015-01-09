@@ -20,7 +20,6 @@ You should have received a copy of the GNU General Public License along with thi
 ### Dependent Projects  
 This software uses controls from the following sources-  
 * [uHunt API](http://uhunt.felix-halim.net/api) for user's information and problem database and latest judge status. 
-* [ActiveButtons.NET](https://github.com/TheCodeKing/ActiveButtons.Net), for title bar buttons.
 * For parsing and editing HTML files, [HTML Agility Pack](http://htmlagilitypack.codeplex.com/). 
 * [NewtonSoft.JSON](http://james.newtonking.com/json) to parse [JSON](http://en.wikipedia.org/wiki/JSON) data file. 
 * [Object List View](http://objectlistview.sourceforge.net/cs/index.html) is the _most used and notable control_. 
