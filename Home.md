@@ -7,6 +7,5 @@ Welcome to the UVA-Arena wiki! This guide will help you to understand different 
 * [A little History](A-little-History)
 * [Quick Guide](Quick-Guide) 
 * [Frequently Asked Questions](FAQ)
-* [End of user licence](Introduction#licence-information)
-* [Support Page](https://sourceforge.net/projects/uvaarena/support)
+* [End of user licence](Introduction#licence-information) 
 
