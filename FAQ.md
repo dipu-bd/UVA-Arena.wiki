@@ -1,5 +1,6 @@
 ### Program crashes or doesn't work?
-In version 1.0 there are some little bugs. Also "Check for update" window appears to be _Not Responding_. Just download the latest version to get rid of this issue.
+In version 1.0 there are some little bugs. "Check for update" window appears to be _Not Responding_. Just download the latest version to get rid of this issue. 
+If this is not your issue please email me details about the bug or [create a new issue](https://github.com/dipu-bd/UVA-Arena/issues).
 
 ### I can not submit problem. Page is not loading.
 Click on **Clear Cache** link on the bottom-right side on the submit page. It will remove the Temporary Internet files and Cache data of your Internet Explorer browser. If this doesn't work open your Internet Explorer and clear Cache and Temporary Internet files manually.  
