@@ -11,7 +11,7 @@ Here is a brief list of the features that this software provides:
 * Mark a problem favourite to view it later.
 * View your accepted problems or hide them from the list.
 * Problems are initially categorized using competitive programming book.
-* You can change category of problems as you like.
+* You can view and set category of any problem.
 * Backup downloaded problem descriptions
 * Restore previously downloaded problem descriptions
 * Search problem list as well as problem description using Deep Search option. 
