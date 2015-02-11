@@ -1,4 +1,4 @@
-There is quite a long story to tell about **UVA Arena**. The first I came up with the idea is almost about one and a half years ago. When I was first introduced to problem solving, I found it is a very boring and painful job to manage codes for new and old problems altogether and find them again when needed. So I started to think about making a software to manage all the codes. That is where the tales of this software begins. 
+There is quite a long story to tell about **UVA Arena**. The first I came up with the idea is almost about one and a half years ago. I found it is a very boring and time consuming job to manage codes for all the problems in a folder. So I started to think about making a software to do it for me automatically. That is where this software began to rise.
 
 Current version is not the very first version of this software. It is actually the third of it's generation. The very first approach was based on [main website of UVA OJ](http://uva.onlinejudge.org/index.php). I named it _UVA Manager_. It was really slow and I rather use a web-browser than using it. 
 
