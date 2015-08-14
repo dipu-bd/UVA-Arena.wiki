@@ -1,3 +1,17 @@
+### Version 1.5
+* Some bugs on category viewer is fixed.
+* Replaced PDF Viewer with a fast and smooth.
+* Redefined startup tasks for better performance.
+* Fixed file delete and rename bugs in codes viewer.
+* Fixed some other minor bugs.
+
+### Version 1.4    
+* New Category system added. Now you can view extended list of problem categories.
+* PDF viewer added for problem descriptions.
+* Removed Backup and Restore buttons from settings.
+* Fixed several minor bugs.
+* Changed input and output system.
+
 ### Version 1.2    
 
 * Startup loop fixed.
