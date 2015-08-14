@@ -1,6 +1,7 @@
 ### Version 1.5
 * Some bugs on category viewer is fixed.
 * Replaced PDF Viewer with a fast and smooth.
+* Added Import Old Codes options in Code viewer.
 * Redefined startup tasks for better performance.
 * Fixed file delete and rename bugs in codes viewer.
 * Fixed some other minor bugs.
