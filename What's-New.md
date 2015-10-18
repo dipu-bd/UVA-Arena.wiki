@@ -1,3 +1,9 @@
+### Version 1.6
+* Problem category viewer design changed
+* "User profile won't download" - fixed.
+* "World Rank not working" - fixed.
+* "User ID not showing in progress tracker tab" - fixed.
+
 ### Version 1.5
 * Some bugs on category viewer is fixed.
 * Replaced PDF Viewer with a fast and smooth.
