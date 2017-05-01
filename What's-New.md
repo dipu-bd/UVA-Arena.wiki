@@ -1,3 +1,8 @@
+### Version 1.7
+* Changed the PDF viewer module.
+* Removed Discussion tab from problem description.
+* uDebug viewer: showing only necessary contents.
+
 ### Version 1.6
 * Problem category viewer design changed
 * "User profile won't download" - fixed.
