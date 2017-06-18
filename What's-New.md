@@ -1,3 +1,7 @@
+### Version 1.8
+* Using PDF.js to display PDF file.
+* Auto input-output loader from uDebug.
+
 ### Version 1.7
 * Changed the PDF viewer module.
 * Removed Discussion tab from problem description.
