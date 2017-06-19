@@ -1,6 +1,8 @@
 ### Version 1.8
-* Using PDF.js to display PDF file.
-* Auto input-output loader from uDebug.
+- Using PDF.js as pdf viewer
+- Auto input-output loader from uDebug
+- Full-screen code editor side by side of problem description
+- Auto select code file after selecting a folder.
 
 ### Version 1.7
 * Changed the PDF viewer module.
